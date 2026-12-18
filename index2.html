@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chandni Adventurers Guild</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">⚔</span>
+            <div>
+                <h2>CHANDNI</h2>
+                <p>ADVENTURERS GUILD</p>
+            </div>
+        </div>
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            ☰
+        </label>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#adventurers">Adventurers</a>
+            <a href="#quests">Quest Board</a>
+            <a href="#rankings">Rankings</a>
+            <a href="#rules">Guild Rules</a>
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <span class="welcome-label">✦ ESTABLISHED IN VIKRAM SAMVAT 1842 ✦</span>
+
+            <h1>
+                CHANDNI<br>
+                <span>ADVENTURERS GUILD</span>
+            </h1>
+
+            <div class="gold-divider"></div>
+
+            <h2>नमस्ते यात्री! हमारे गिल्ड में आपका स्वागत है।</h2>
+
+            <p>
+                Yahan milenge tumhe duniya ke sabse khatarnak,
+                talented aur kabhi-kabhi thode pagal adventurers.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#adventurers" class="primary-button">Explore Adventurers</a>
+                <a href="#quests" class="secondary-button">View Quest Board</a>
+            </div>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>✦ साहस ही सबसे बड़ा हथियार है ✦</span>
+        </div>
+
+    </section>
+
+
+    <!-- GUILD STATISTICS -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2>1,248</h2>
+            <p>Registered Adventurers</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>86</h2>
+            <p>Active Quests</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>9,521</h2>
+            <p>Completed Quests</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>07</h2>
+            <p>Legendary Members</p>
+        </div>
+
+    </section>
+
+
+    <!-- ADVENTURERS SECTION -->
+
+    <section class="section" id="adventurers">
+
+        <div class="section-heading">
+            <span>✦ MEET OUR WARRIORS ✦</span>
+            <h2>Our Adventurers</h2>
+            <p>Apni quest ke liye sahi bande chuno. Galat choice mehengi pad sakti hai.</p>
+        </div>
+
+
+        <div class="adventurer-grid">
+
+            <!-- BHEEM -->
+
+            <div class="adventurer-card">
+
+                <div class="character-image bheem"></div>
+
+                <div class="character-info">
+
+                    <span class="rank s-rank">S RANK</span>
+
+                    <h3>Bheem</h3>
+
+                    <p class="character-class">Warrior · Tank</p>
+
+                    <p class="description">
+                        Taakat itni ki pahaad hila de.
+                        Bhookh bhi utni hi khatarnak.
+                    </p>
+
+                    <div class="character-stats">
+                        <span>STR <b>98</b></span>
+                        <span>DEF <b>95</b></span>
+                        <span>AGI <b>70</b></span>
+                    </div>
+
+                    <div class="hiring">
+                        <span>500 Gold / Quest</span>
+                        <a href="#quests">Hire</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHUTKI -->
+
+            <div class="adventurer-card">
+
+                <div class="character-image chutki"></div>
+
+                <div class="character-info">
+
+                    <span class="rank a-rank">A RANK</span>
+
+                    <h3>Chutki</h3>
+
+                    <p class="character-class">Mage · Healer</p>
+
+                    <p class="description">
+                        Dimaag aur magic dono mein expert.
+                        Team ki sabse samajhdaar member.
+                    </p>
+
+                    <div class="character-stats">
+                        <span>INT <b>96</b></span>
+                        <span>MAG <b>92</b></span>
+                        <span>AGI <b>75</b></span>
+                    </div>
+
+                    <div class="hiring">
+                        <span>350 Gold / Quest</span>
+                        <a href="#quests">Hire</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RAJU -->
+
+            <div class="adventurer-card">
+
+                <div class="character-image raju"></div>
+
+                <div class="character-info">
+
+                    <span class="rank b-rank">B RANK</span>
+
+                    <h3>Raju</h3>
+
+                    <p class="character-class">Assassin · Strategist</p>
+
+                    <p class="description">
+                        Chhota packet, bada dhamaka.
+                        Planning iska favourite weapon hai.
+                    </p>
+
+                    <div class="character-stats">
+                        <span>STR <b>65</b></span>
+                        <span>INT <b>88</b></span>
+                        <span>AGI <b>94</b></span>
+                    </div>
+
+                    <div class="hiring">
+                        <span>200 Gold / Quest</span>
+                        <a href="#quests">Hire</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- KAALIA -->
+
+            <div class="adventurer-card">
+
+                <div class="character-image kaalia"></div>
+
+                <div class="character-info">
+
+                    <span class="rank a-rank">A RANK</span>
+
+                    <h3>Kaalia</h3>
+
+                    <p class="character-class">Mercenary · Rogue</p>
+
+                    <p class="description">
+                        Andhere mein aata hai, kaam karta hai
+                        aur bina bataye gayab ho jaata hai.
+                    </p>
+
+                    <div class="character-stats">
+                        <span>STR <b>82</b></span>
+                        <span>INT <b>85</b></span>
+                        <span>AGI <b>99</b></span>
+                    </div>
+
+                    <div class="hiring">
+                        <span>400 Gold / Quest</span>
+                        <a href="#quests">Hire</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- GOJO SPECIAL PROFILE -->
+
+        <div class="legendary-card">
+
+            <div class="legendary-image"></div>
+
+            <div class="legendary-info">
+
+                <span class="rank ss-rank">SS RANK · SUPREME</span>
+
+                <span class="legendary-label">✦ THE STRONGEST ✦</span>
+
+                <h2>GOJO SATORU</h2>
+
+                <p class="character-class">Special Grade Sorcerer</p>
+
+                <p>
+                    "Relax. Tum log bas dekhte raho."
+
+                    <br><br>
+
+                    Six Eyes ka malik. Limitless ka master.
+                    Is guild mein inse zyada powerful koi nahi.
+                </p>
+
+                <div class="abilities">
+                    <span>INFINITY</span>
+                    <span>SIX EYES</span>
+                    <span>LIMITLESS</span>
+                    <span>DOMAIN EXPANSION</span>
+                </div>
+
+                <div class="unavailable">
+                    CURRENTLY UNAVAILABLE FOR HIRING
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUEST BOARD -->
+
+    <section class="quest-section" id="quests">
+
+        <div class="section-heading">
+            <span>✦ ADVENTURE AWAITS ✦</span>
+            <h2>Quest Board</h2>
+            <p>Har quest ki apni kahani hai. Tumhari kahani kaunsi hogi?</p>
+        </div>
+
+
+        <div class="quest-grid">
+
+            <div class="quest-card">
+
+                <span class="quest-rank e-rank">E RANK</span>
+
+                <h3>The Missing Cow</h3>
+
+                <p class="location">📍 Vrindavan Forest</p>
+
+                <p>
+                    Gaon ki ek gaay jungle mein kho gayi hai.
+                    Use dhoondhkar wapas lana hai.
+                </p>
+
+                <div class="quest-footer">
+                    <span>Reward: 150 Gold</span>
+                    <span>Easy</span>
+                </div>
+
+            </div>
+
+
+            <div class="quest-card">
+
+                <span class="quest-rank c-rank">C RANK</span>
+
+                <h3>The Haunted Haveli</h3>
+
+                <p class="location">📍 Chandrapur Village</p>
+
+                <p>
+                    Ek purani haveli se ajeeb awaazein aa rahi hain.
+                    Gaon wale darr ke maare paas nahi jaate.
+                </p>
+
+                <div class="quest-footer">
+                    <span>Reward: 800 Gold</span>
+                    <span>Medium</span>
+                </div>
+
+            </div>
+
+
+            <div class="quest-card">
+
+                <span class="quest-rank a-rank">A RANK</span>
+
+                <h3>Dragon of the North</h3>
+
+                <p class="location">📍 Himalaya Mountains</p>
+
+                <p>
+                    Ek ancient dragon ne pahaadi kingdom mein
+                    tabahi macha rakhi hai.
+                </p>
+
+                <div class="quest-footer">
+                    <span>Reward: 5,000 Gold</span>
+                    <span>Hard</span>
+                </div>
+
+            </div>
+
+
+            <div class="quest-card">
+
+                <span class="quest-rank s-rank">S RANK</span>
+
+                <h3>The Cursed Temple</h3>
+
+                <p class="location">📍 Mahakaal Ruins</p>
+
+                <p>
+                    Ek ancient temple mein chhupi hui
+                    mysterious power ko investigate karo.
+                </p>
+
+                <div class="quest-footer">
+                    <span>Reward: 12,000 Gold</span>
+                    <span>Extreme</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="quest-notice">
+            ⚠ Guild notice: Quest accept karne se pehle apni aukaat zaroor check kar lena.
+        </div>
+
+    </section>
+
+
+    <!-- RANKINGS -->
+
+    <section class="section" id="rankings">
+
+        <div class="section-heading">
+            <span>✦ HALL OF FAME ✦</span>
+            <h2>Guild Rankings</h2>
+            <p>Naam kamaana aasaan nahi hota, janaab.</p>
+        </div>
+
+
+        <div class="ranking-list">
+
+            <div class="ranking-item">
+                <span>01</span>
+                <h3>Gojo Satoru</h3>
+                <span class="rank ss-rank">SS</span>
+            </div>
+
+            <div class="ranking-item">
+                <span>02</span>
+                <h3>Bheem</h3>
+                <span class="rank s-rank">S</span>
+            </div>
+
+            <div class="ranking-item">
+                <span>03</span>
+                <h3>Kaalia</h3>
+                <span class="rank a-rank">A</span>
+            </div>
+
+            <div class="ranking-item">
+                <span>04</span>
+                <h3>Chutki</h3>
+                <span class="rank a-rank">A</span>
+            </div>
+
+            <div class="ranking-item">
+                <span>05</span>
+                <h3>Raju</h3>
+                <span class="rank b-rank">B</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- GUILD RULES -->
+
+    <section class="rules-section" id="rules">
+
+        <div class="section-heading">
+            <span>✦ IMPORTANT ANNOUNCEMENT ✦</span>
+            <h2>Guild Rules</h2>
+            <p>Guild mein rehna hai toh rules follow karne padenge.</p>
+        </div>
+
+
+        <div class="rules-grid">
+
+            <div class="rule">
+                <span>01</span>
+                <p>Quest accept karne ke baad bhaagna mana hai.</p>
+            </div>
+
+            <div class="rule">
+                <span>02</span>
+                <p>Reward ke liye jhooth bolna mana hai.</p>
+            </div>
+
+            <div class="rule">
+                <span>03</span>
+                <p>Guild Master se panga lena mana hai.</p>
+            </div>
+
+            <div class="rule">
+                <span>04</span>
+                <p>Raju ko free food dena mana hai. Woh poora stock kha jaata hai.</p>
+            </div>
+
+            <div class="rule">
+                <span>05</span>
+                <p>SS Rank adventurers ko bina appointment disturb na karein.</p>
+            </div>
+
+            <div class="rule">
+                <span>06</span>
+                <p>Apne level se zyada dangerous quest accept karne ki zimmedari tumhari hogi.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            ⚔ CHANDNI ADVENTURERS GUILD
+        </div>
+
+        <p>
+            "Quest tumhara, jaan hamari... payment advance mein!"
+        </p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#adventurers">Adventurers</a>
+            <a href="#quests">Quests</a>
+            <a href="#rules">Guild Rules</a>
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 Chandni Adventurers Guild. All rights reserved.
+            <br>
+            A fictional fantasy guild. Built with HTML & CSS.
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
